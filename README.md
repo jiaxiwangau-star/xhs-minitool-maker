@@ -26,3 +26,7 @@
 - `references/monetization.md`：免费到付费
 - `references/release.md`：上传、预览、送审、版本管理
 - `references/pitfalls.md`：踩过的坑和好用的做法
+
+## 许可
+
+MIT，随便用、随便改、随便转。
