@@ -59,8 +59,8 @@
 
   <header class="top mono">
     <span>xhs-minitool-maker</span>
-    <span class="tag">小红书小工具 · 从点子到上线</span>
-    <span>free to use · MIT</span>
+    <span class="tag">小红书小工具制作 Skill</span>
+    <span>free · MIT license</span>
   </header>
 
   <h1 class="hero" aria-label="jessie's skill">
@@ -68,28 +68,28 @@
   </h1>
 
   <div class="card lead">
-    做一个小红书小工具，要想清楚做什么、看懂平台规矩、打包、送审，还会踩不少坑。我把自己做小工具的整套流程写成了这个 skill：交给你的 AI，它会先问你几个问题，再一步步陪你做到上线。免费拿去用，玩得开心。
+    用于制作小红书小工具的 AI Skill。安装后，AI 会先和你梳理需求，再按流程完成开发、自检、预览和提交审核。免费使用。
   </div>
 
   <h2><span class="tall">how it works</span></h2>
-  <p class="mono sub">九步，AI 会一步一步带你走</p>
+  <p class="mono sub">九个阶段</p>
   <div class="steps">
-    <div class="step"><div class="n"><span class="tall">00</span></div><h3>查官方文档</h3><p>平台变得快。开工前先看一眼最新文档，有新能力先告诉你。</p></div>
-    <div class="step"><div class="n"><span class="tall">01</span></div><h3>聊清楚</h3><p>一次只问一个问题：做给谁、玩完让人做什么、要不要收费。最后出一页需求说明。</p></div>
-    <div class="step"><div class="n"><span class="tall">02</span></div><h3>能不能做</h3><p>把点子分成能做、要绕路、做不到三档，再算一下包的大小。</p></div>
-    <div class="step"><div class="n"><span class="tall">03</span></div><h3>先出小样</h3><p>先做最小的一版给你看，方向对了再往下做。</p></div>
-    <div class="step"><div class="n"><span class="tall">04</span></div><h3>开发</h3><p>交给小红书官方的打包 skill，再守几条：能力先判断、失败有退路、老手机不卡。</p></div>
-    <div class="step"><div class="n"><span class="tall">05</span></div><h3>自检</h3><p>自家检查、官方检查、本地模拟，任何一道没过就停下。</p></div>
-    <div class="step"><div class="n"><span class="tall">06</span></div><h3>扫码预览</h3><p>上传出预览码，你用小红书扫一扫，在自己手机上看一遍。</p></div>
-    <div class="step"><div class="n"><span class="tall">07</span></div><h3>送审</h3><p>选好类目、勾好权限再提交。你说可以送审，它才送。</p></div>
-    <div class="step"><div class="n"><span class="tall">08</span></div><h3>上线以后</h3><p>查审核结果、记更新日志、管版本号，下次更新照着走。</p></div>
+    <div class="step"><div class="n"><span class="tall">00</span></div><h3>查阅官方文档</h3><p>开工前核对最新文档，确认新增能力和已下线的接口。</p></div>
+    <div class="step"><div class="n"><span class="tall">01</span></div><h3>梳理需求</h3><p>逐项确认使用人群、核心玩法、完成后的出口和收费方式，输出一页需求说明。</p></div>
+    <div class="step"><div class="n"><span class="tall">02</span></div><h3>评估可行性</h3><p>按可直接实现、需调整、无法实现三类评估功能，并估算包体大小。</p></div>
+    <div class="step"><div class="n"><span class="tall">03</span></div><h3>制作小样</h3><p>先完成最小版本，确认方向后再继续开发。</p></div>
+    <div class="step"><div class="n"><span class="tall">04</span></div><h3>开发</h3><p>基于小红书官方打包 Skill 开发，做好能力检测、失败兜底和低端机型适配。</p></div>
+    <div class="step"><div class="n"><span class="tall">05</span></div><h3>自检</h3><p>运行自查脚本、官方检查和本地模拟，任一项未通过即停止。</p></div>
+    <div class="step"><div class="n"><span class="tall">06</span></div><h3>预览</h3><p>上传后生成预览码，用小红书扫码在手机上确认。</p></div>
+    <div class="step"><div class="n"><span class="tall">07</span></div><h3>提交审核</h3><p>确认类目和权限后提交。只有在你确认后才会提交。</p></div>
+    <div class="step"><div class="n"><span class="tall">08</span></div><h3>发布后</h3><p>查看审核结果，记录更新日志，管理版本号。</p></div>
   </div>
 
   <h2><span class="tall">install</span></h2>
   <div class="rows">
-    <div class="row"><b>Claude Code / Claude 桌面版</b><p>把整个 <code>xhs-minitool-maker</code> 文件夹放进 <code>~/.claude/skills/</code>，所有项目都能用。</p></div>
-    <div class="row"><b>claude.ai 网页版</b><p>在设置的 Skills 里，上传这个文件夹打成的 zip。</p></div>
-    <div class="row"><b>其他 AI 工具</b><p>把 <code>SKILL.md</code> 和 <code>references</code> 里的几份文件当作说明交给它。</p></div>
+    <div class="row"><b>Claude Code / Claude 桌面版</b><p>将 <code>xhs-minitool-maker</code> 文件夹放入 <code>~/.claude/skills/</code>。</p></div>
+    <div class="row"><b>claude.ai</b><p>在设置 › Skills 中上传该文件夹的 zip 文件。</p></div>
+    <div class="row"><b>其他 AI 工具</b><p>将 <code>SKILL.md</code> 和 <code>references</code> 中的文件作为说明提供给 AI。</p></div>
   </div>
 
   <h2><span class="tall">just say</span></h2>
@@ -101,8 +101,8 @@
   </div>
 
   <div class="card note" style="margin-top:56px">
-    <b>说在前面</b><br>
-    平台规则变化很快，这里写的是 2026 年 12 月的情况，一切以小红书官方在线文档为准。写代码和打包那一步用的是小红书官方的打包 skill，在创作服务平台的小工具上传页复制改写口令就能拿到。
+    <b>说明</b><br>
+    内容基于 2026 年 12 月的平台规则，请以小红书官方文档为准。开发和打包使用小红书官方打包 Skill，可在创作服务平台的小工具上传页复制改写口令获取。
   </div>
 
   <footer class="mono">
