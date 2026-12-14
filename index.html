@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>jessie's skill · 小红书小工具制作</title>
+<style>
+  :root { --pink: #f4c6e7; --teal: #7cbcbf; --ink: #1f1f1f; --white: #fff; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: var(--pink); color: var(--ink); font-family: "Helvetica Neue", Helvetica, Arial, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; -webkit-font-smoothing: antialiased; }
+  .mono { font-family: "SF Mono", Menlo, Consolas, "Courier New", monospace; font-size: 14px; letter-spacing: .02em; }
+  .wrap { max-width: 1280px; margin: 0 auto; padding: 0 28px 64px; }
+  header.top { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 26px 0; flex-wrap: wrap; }
+  header.top .tag { border: 1.5px solid var(--ink); padding: 7px 12px; }
+
+  /* 大字：系统字体纵向拉高，做出窄长的感觉 */
+  .tall { display: inline-block; transform: scaleY(1.5); transform-origin: 50% 100%; font-weight: 700; letter-spacing: -.045em; line-height: .78; }
+  .hero { padding: 18px 0 8px; font-weight: 700; }
+  .hero svg { display: block; width: 100%; height: auto; overflow: visible; }
+  .hero text { fill: var(--ink); font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-weight: 700; }
+  .hero .teal { fill: var(--teal); }
+  .card { background: var(--white); padding: clamp(22px, 3.2vw, 40px) clamp(22px, 3.6vw, 44px); margin-top: 40px; }
+  .lead { font-size: clamp(19px, 2.3vw, 30px); line-height: 1.6; }
+
+  h2 { font-size: clamp(46px, 7vw, 96px); margin: 84px 0 4px; }
+  h2 .tall { transform-origin: 0 100%; }
+  .sub { margin-top: 12px; }
+
+  /* 流程 */
+  .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 28px; }
+  .step { background: var(--white); padding: 20px 20px 22px; border: 1.5px solid transparent; }
+  .step:hover { border-color: var(--teal); }
+  .step .n { font-size: 56px; color: var(--teal); }
+  .step .n .tall { transform-origin: 0 100%; }
+  .step h3 { font-size: 20px; margin: 22px 0 8px; }
+  .step p { font-size: 15px; line-height: 1.65; }
+
+  /* 怎么装 */
+  .rows { margin-top: 28px; border-top: 1.5px solid var(--ink); }
+  .row { display: grid; grid-template-columns: 300px 1fr; gap: 20px; padding: 20px 0; border-bottom: 1.5px solid var(--ink); }
+  .row b { font-size: 19px; }
+  .row p { font-size: 16px; line-height: 1.7; }
+  code { font-family: "SF Mono", Menlo, Consolas, monospace; font-size: .9em; background: var(--white); padding: 1px 6px; }
+
+  /* 怎么开口 */
+  .say { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+  .say span { background: var(--white); border: 1.5px solid var(--ink); padding: 12px 18px; font-size: 17px; }
+  .say span:nth-child(2n) { background: var(--teal); color: var(--white); border-color: var(--teal); }
+
+  .note { font-size: 15px; line-height: 1.75; }
+  footer { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-top: 90px; padding-top: 18px; border-top: 1.5px solid var(--ink); }
+
+  @media (max-width: 860px) { .steps { grid-template-columns: 1fr 1fr; } .row { grid-template-columns: 1fr; gap: 6px; } }
+  @media (max-width: 520px) { .wrap { padding: 0 18px 48px; } .steps { grid-template-columns: 1fr; } header.top .mono:last-child { display: none; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top mono">
+    <span>xhs-minitool-maker</span>
+    <span class="tag">小红书小工具 · 从点子到上线</span>
+    <span>free to use · MIT</span>
+  </header>
+
+  <h1 class="hero" aria-label="jessie's skill">
+    <svg viewBox="0 0 1000 250" preserveAspectRatio="none" aria-hidden="true"><text x="0" y="192" textLength="1000" lengthAdjust="spacingAndGlyphs" font-size="262">jessie's <tspan class="teal">skill.</tspan></text></svg>
+  </h1>
+
+  <div class="card lead">
+    做一个小红书小工具，要想清楚做什么、看懂平台规矩、打包、送审，还会踩不少坑。我把自己做小工具的整套流程写成了这个 skill：交给你的 AI，它会先问你几个问题，再一步步陪你做到上线。免费拿去用，玩得开心。
+  </div>
+
+  <h2><span class="tall">how it works</span></h2>
+  <p class="mono sub">九步，AI 会一步一步带你走</p>
+  <div class="steps">
+    <div class="step"><div class="n"><span class="tall">00</span></div><h3>查官方文档</h3><p>平台变得快。开工前先看一眼最新文档，有新能力先告诉你。</p></div>
+    <div class="step"><div class="n"><span class="tall">01</span></div><h3>聊清楚</h3><p>一次只问一个问题：做给谁、玩完让人做什么、要不要收费。最后出一页需求说明。</p></div>
+    <div class="step"><div class="n"><span class="tall">02</span></div><h3>能不能做</h3><p>把点子分成能做、要绕路、做不到三档，再算一下包的大小。</p></div>
+    <div class="step"><div class="n"><span class="tall">03</span></div><h3>先出小样</h3><p>先做最小的一版给你看，方向对了再往下做。</p></div>
+    <div class="step"><div class="n"><span class="tall">04</span></div><h3>开发</h3><p>交给小红书官方的打包 skill，再守几条：能力先判断、失败有退路、老手机不卡。</p></div>
+    <div class="step"><div class="n"><span class="tall">05</span></div><h3>自检</h3><p>自家检查、官方检查、本地模拟，任何一道没过就停下。</p></div>
+    <div class="step"><div class="n"><span class="tall">06</span></div><h3>扫码预览</h3><p>上传出预览码，你用小红书扫一扫，在自己手机上看一遍。</p></div>
+    <div class="step"><div class="n"><span class="tall">07</span></div><h3>送审</h3><p>选好类目、勾好权限再提交。你说可以送审，它才送。</p></div>
+    <div class="step"><div class="n"><span class="tall">08</span></div><h3>上线以后</h3><p>查审核结果、记更新日志、管版本号，下次更新照着走。</p></div>
+  </div>
+
+  <h2><span class="tall">install</span></h2>
+  <div class="rows">
+    <div class="row"><b>Claude Code / Claude 桌面版</b><p>把整个 <code>xhs-minitool-maker</code> 文件夹放进 <code>~/.claude/skills/</code>，所有项目都能用。</p></div>
+    <div class="row"><b>claude.ai 网页版</b><p>在设置的 Skills 里，上传这个文件夹打成的 zip。</p></div>
+    <div class="row"><b>其他 AI 工具</b><p>把 <code>SKILL.md</code> 和 <code>references</code> 里的几份文件当作说明交给它。</p></div>
+  </div>
+
+  <h2><span class="tall">just say</span></h2>
+  <div class="say">
+    <span>我想做一个小红书小工具</span>
+    <span>帮我把这个网页做成小红书小工具</span>
+    <span>我的小工具要更新，帮我送审</span>
+    <span>小红书小工具能做什么？</span>
+  </div>
+
+  <div class="card note" style="margin-top:56px">
+    <b>说在前面</b><br>
+    平台规则变化很快，这里写的是 2026 年 12 月的情况，一切以小红书官方在线文档为准。写代码和打包那一步用的是小红书官方的打包 skill，在创作服务平台的小工具上传页复制改写口令就能拿到。
+  </div>
+
+  <footer class="mono">
+    <span>jessie's skill · xhs-minitool-maker</span>
+    <span>made with love · 2026</span>
+  </footer>
+
+</div>
+</body>
+</html>
