@@ -34,6 +34,9 @@
   .step .n .tall { transform-origin: 0 100%; }
   .step h3 { font-size: 20px; margin: 22px 0 8px; }
   .step p { font-size: 15px; line-height: 1.65; }
+  .step ul { list-style: none; margin-top: 12px; padding-top: 12px; border-top: 1.5px solid var(--pink); }
+  .step li { font-size: 14px; line-height: 1.6; padding-left: 14px; position: relative; margin-top: 6px; }
+  .step li::before { content: ""; position: absolute; left: 0; top: .62em; width: 6px; height: 6px; background: var(--teal); }
 
   /* 怎么装 */
   .rows { margin-top: 28px; border-top: 1.5px solid var(--ink); }
@@ -72,17 +75,27 @@
   </div>
 
   <h2><span class="tall">how it works</span></h2>
-  <p class="mono sub">九个阶段</p>
+  <p class="mono sub">九个阶段，每个阶段的具体内容</p>
   <div class="steps">
-    <div class="step"><div class="n"><span class="tall">00</span></div><h3>查阅官方文档</h3><p>开工前核对最新文档，确认新增能力和已下线的接口。</p></div>
-    <div class="step"><div class="n"><span class="tall">01</span></div><h3>梳理需求</h3><p>逐项确认使用人群、核心玩法、完成后的出口和收费方式，输出一页需求说明。</p></div>
-    <div class="step"><div class="n"><span class="tall">02</span></div><h3>评估可行性</h3><p>按可直接实现、需调整、无法实现三类评估功能，并估算包体大小。</p></div>
-    <div class="step"><div class="n"><span class="tall">03</span></div><h3>制作小样</h3><p>先完成最小版本，确认方向后再继续开发。</p></div>
-    <div class="step"><div class="n"><span class="tall">04</span></div><h3>开发</h3><p>基于小红书官方打包 Skill 开发，做好能力检测、失败兜底和低端机型适配。</p></div>
-    <div class="step"><div class="n"><span class="tall">05</span></div><h3>自检</h3><p>运行自查脚本、官方检查和本地模拟，任一项未通过即停止。</p></div>
-    <div class="step"><div class="n"><span class="tall">06</span></div><h3>预览</h3><p>上传后生成预览码，用小红书扫码在手机上确认。</p></div>
-    <div class="step"><div class="n"><span class="tall">07</span></div><h3>提交审核</h3><p>确认类目和权限后提交。只有在你确认后才会提交。</p></div>
-    <div class="step"><div class="n"><span class="tall">08</span></div><h3>发布后</h3><p>查看审核结果，记录更新日志，管理版本号。</p></div>
+    <div class="step"><div class="n"><span class="tall">00</span></div><h3>查阅官方文档</h3><p>核对最新文档，确认新增能力和已下线的接口。</p><ul><li>查看文档的更新日期和通知栏</li><li>列出新增能力和变更的限制</li><li>无法打开文档时如实说明</li></ul></div>
+    <div class="step"><div class="n"><span class="tall">01</span></div><h3>梳理需求</h3><p>逐项确认，最后输出一页需求说明。</p><ul><li>使用人群和使用场景</li><li>核心玩法和完成后的出口：发笔记、存相册或分享</li><li>参考案例和视觉风格</li><li>免费、付费或免费版加付费版</li></ul></div>
+    <div class="step"><div class="n"><span class="tall">02</span></div><h3>评估可行性</h3><p>按可直接实现、需调整、无法实现三类评估功能。</p><ul><li>离线运行：不能联网、外链或下载文件</li><li>包体不超过 10 MiB，文件数在 200 个以内</li><li>兼容 Android 8.1 及以上的老机型</li><li>估算字体、图片和代码的体积</li></ul></div>
+    <div class="step"><div class="n"><span class="tall">03</span></div><h3>制作小样</h3><p>先完成最小版本，确认方向后再继续开发。</p><ul><li>只做核心玩法和视觉质感</li><li>预留顶部按钮区和底部横条的安全区</li><li>界面和文案改动先确认再开发</li></ul></div>
+    <div class="step"><div class="n"><span class="tall">04</span></div><h3>开发</h3><p>基于小红书官方打包 Skill 完成代码和打包。</p><ul><li>调用平台能力前先检测，不支持时隐藏入口</li><li>操作失败时提供兜底方案，并显示错误原因</li><li>画面不变时不重绘，避免发热和卡顿</li></ul></div>
+    <div class="step"><div class="n"><span class="tall">05</span></div><h3>自检</h3><p>任一项无法运行或未通过，即停止发布。</p><ul><li>自查脚本：文件类型、内联脚本、外链、语法版本、文件数和体积</li><li>官方检查脚本 audit_artifact.py</li><li>本地模拟存图、发笔记和失败流程</li></ul></div>
+    <div class="step"><div class="n"><span class="tall">06</span></div><h3>预览</h3><p>上传后生成预览码，在手机上确认。</p><ul><li>新工具首次需在创作服务平台网页创建</li><li>使用小红书 App 扫描预览码</li><li>在 iPhone 和 Android 上检查按钮、保存、发布页和发热</li></ul></div>
+    <div class="step"><div class="n"><span class="tall">07</span></div><h3>提交审核</h3><p>确认后提交，只有在你同意后才会提交。</p><ul><li>每次重新选择类目和权限</li><li>准备名称、简介、图标（1:1）和封面（3:4）</li><li>同一时间只能有一个版本在审核中</li></ul></div>
+    <div class="step"><div class="n"><span class="tall">08</span></div><h3>发布后</h3><p>跟进审核结果，管理每一次更新。</p><ul><li>未通过时记录驳回原因</li><li>送审时同步写更新日志，三处版本号保持一致</li><li>上线后，已发布笔记中的小工具自动更新为新版</li></ul></div>
+  </div>
+
+  <h2><span class="tall">what's inside</span></h2>
+  <div class="rows">
+    <div class="row"><b>SKILL.md</b><p>总流程和各阶段的规则。</p></div>
+    <div class="row"><b>brainstorm.md</b><p>需求访谈的问题清单和需求说明模板。</p></div>
+    <div class="row"><b>platform.md</b><p>平台规范、常见形态和各项平台能力的用法。</p></div>
+    <div class="row"><b>monetization.md</b><p>免费版与付费版的划分方式和引导方法。</p></div>
+    <div class="row"><b>release.md</b><p>上传、预览、提交审核和版本管理。</p></div>
+    <div class="row"><b>pitfalls.md</b><p>审核、真机测试和开发中的常见问题及解决方法。</p></div>
   </div>
 
   <h2><span class="tall">install</span></h2>
